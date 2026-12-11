@@ -1,0 +1,14 @@
+# 游戏美术素材（版权归游戏方，不上传）
+mod/assets/*
+!mod/assets/README.md
+*.png
+*.ico
+
+# 编译产物
+*.exe
+*.zip
+
+# 插件运行时生成的文件
+*.txt
+*.log
+*.working
