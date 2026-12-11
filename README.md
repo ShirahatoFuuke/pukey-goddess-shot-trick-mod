@@ -11,7 +11,7 @@
 
 ## 下载与安装
 
-到 [Releases](../../releases) 下载 `酒诡助手.zip`：
+到 [Releases](../../releases) 下载 `jiugui-helper-v1.0.zip`（解压后是「酒诡助手」文件夹）：
 
 1. 解压，关掉游戏
 2. 双击「一键安装.exe」，会自动找到 Steam 里的游戏（找不到时手动选游戏文件夹）
